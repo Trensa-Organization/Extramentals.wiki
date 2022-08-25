@@ -5,6 +5,8 @@ This give you points in killing mobs
 
 
 ## Points
+"Error" are Mobs that aren't updated in 
+the API.
 ### Mobs
 * **Allay**: +160 Error
 * **Axolotl**: +160 Error
