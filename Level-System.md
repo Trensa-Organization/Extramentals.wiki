@@ -49,7 +49,7 @@ the API.
 * **Pillager**: +120 Points
 * **Pollar_Bear**: +280 Points
 * **Pufferfish**: +70 Points
-* **Rabbit**: +60 Points
+* **Rabbit**: +40 Points
 * **Ravager**: +320 Points
 * **Salmon**: +60 Points
 * **Sheep**: +40 Points
