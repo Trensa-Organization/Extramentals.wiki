@@ -47,7 +47,16 @@ This give you points in killing mobs
 * **Mooshroom**: +160 Points
 * **Mule**: +160 Points
 * **Ocelot**: +160 Points
-* **Ocelot**: +160 Points
-* **Ocelot**: +160 Points
-* **Ocelot**: +160 Points
+* **Panda**: +160 Points
+* **parrot**: +160 Points
+* **Phantom**: +160 Points
+* **Piglin**: +160 Points
+* **Piglin_Brute**: +160 Points
+* **Pillager**: +160 Points
+* **Pollar_Bear**: +160 Points
+* **Pufferfish**: +160 Points
+* **Rabbit**: +160 Points
+* **Rabbit**: +160 Points
+* **Rabbit**: +160 Points
+* **Rabbit**: +160 Points
 
