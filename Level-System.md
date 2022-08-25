@@ -56,12 +56,12 @@ This give you points in killing mobs
 * **Pollar_Bear**: +160 Points
 * **Pufferfish**: +160 Points
 * **Rabbit**: +160 Points
-* **Rabbit**: +160 Points
-* **Rabbit**: +160 Points
-* **Rabbit**: +160 Points
-* **Rabbit**: +160 Points
-* **Rabbit**: +160 Points
-* **Rabbit**: +160 Points
-* **Rabbit**: +160 Points
+* **Ravager**: +160 Points
+* **Salmon**: +160 Points
+* **Shulker**: +160 Points
+* **Silverfish**: +160 Points
+* **Skeleton_Horse**: +160 Points
+* **Stray**: +160 Points
+* **Strider**: +160 Points
 * **Rabbit**: +160 Points
 
