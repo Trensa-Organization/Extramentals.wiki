@@ -59,4 +59,9 @@ This give you points in killing mobs
 * **Rabbit**: +160 Points
 * **Rabbit**: +160 Points
 * **Rabbit**: +160 Points
+* **Rabbit**: +160 Points
+* **Rabbit**: +160 Points
+* **Rabbit**: +160 Points
+* **Rabbit**: +160 Points
+* **Rabbit**: +160 Points
 
