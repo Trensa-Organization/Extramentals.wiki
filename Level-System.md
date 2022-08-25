@@ -29,7 +29,7 @@ the API.
 * **Evoker**: +200 Points
 * **Fox**: +60 Points
 * **Frog**: +60 Error
-* **Ghast**: +20000 Points
+* **Ghast**: +5000 Points
 * **Glow_Squid**: +120 Error
 * **Goat**: +100 Points
 * **Guardian**: +160 Points
