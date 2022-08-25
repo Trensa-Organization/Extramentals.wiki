@@ -51,7 +51,7 @@ the API.
 * **Pufferfish**: +70 Points
 * **Rabbit**: +40 Points
 * **Ravager**: +320 Points
-* **Salmon**: +60 Points
+* **Salmon**: +40 Points
 * **Sheep**: +40 Points
 * **Shulker**: +140 Points
 * **Silverfish**: +60 Points
@@ -73,6 +73,7 @@ the API.
 * **Warden**: +20000 Error
 * **Witch**: +270 Points
 * **Wither**: +20000 Points
+* **Wither_Skeleton**: +320 Points
 * **Wolf**: +70 Points
 * **Zoglin**: +300 Error
 * **Zombie**: +100 Points
