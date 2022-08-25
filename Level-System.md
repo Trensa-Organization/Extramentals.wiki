@@ -6,8 +6,8 @@ This give you points in killing mobs
 
 ## Points
 ### Mobs
-* **Allay**: +160 Points
-* **Axolotl**: +160 Points
+`* **Allay**: +160 Points`
+`* **Axolotl**: +160 Point`s
 * **Bat**: +160 Points
 * **Bee**: +160 Points
 * **Blaze**: +350 Points
@@ -25,12 +25,12 @@ This give you points in killing mobs
 * **Endermite**: +160 Points
 * **Evoker**: +160 Points
 * **Fox**: +160 Points
-* **Frog**: +160 Points
+`* **Frog**: +160 Points`
 * **Ghast**: +160 Points
-* **Glow_Squid**: +160 Points
+`* **Glow_Squid**: +160 Points`
 * **Goat**: +160 Points
 * **Guardian**: +160 Points
-* **Hoglin**: +160 Points
+`* **Hoglin**: +160 Points`
 * **Horse**: +160 Points
 * **Husk**: +160 Points
 * **Llama**: +160 Points
@@ -41,8 +41,8 @@ This give you points in killing mobs
 * **Panda**: +160 Points
 * **Phantom**: +160 Points
 * **Pig**: +60 Points
-* **Piglin**: +160 Points
-* **Piglin_Brute**: +160 Points
+`* **Piglin**: +160 Points`
+`* **Piglin_Brute**: +160 Points`
 * **Pillager**: +160 Points
 * **Pollar_Bear**: +160 Points
 * **Pufferfish**: +160 Points
@@ -58,9 +58,9 @@ This give you points in killing mobs
 * **Spider**: +140 Points
 * **Spider**: +140 Points
 * **Squid**: +80 Points
-* **Stray**: +160 Points
-* **Strider**: +160 Points
-* **Tadpole**: +160 Points
+`* **Stray**: +160 Points`
+`* **Strider**: +160 Points`
+`* **Tadpole**: +160 Points`
 * **Trader_Llama**: +160 Points
 * **Tropical_Fish**: +160 Points
 * **Turtle**: +160 Points
@@ -68,13 +68,13 @@ This give you points in killing mobs
 * **Villager**: +160 Points
 * **Vindicator**: +160 Points
 * **Wandering_Trader**: +160 Points
-* **Warden**: +160 Points
+`* **Warden**: +160 Points`
 * **Witch**: +270 Points
 * **Wither**: +160 Points
 * **Wolf**: +160 Points
-* **Zoglin**: +160 Points
+`* **Zoglin**: +160 Points`
 * **Zombie**: +100 Points
 * **Zombie_Horse**: +160 Points
 * **Zombie_Villager**: +160 Points
-* **Zombified_Piglin**: +160 Points
+`* **Zombified_Piglin**: +160 Points`
 * **Parrot**: +160 Points
