@@ -8,8 +8,8 @@ This give you points in killing mobs
 "Error" are Mobs that aren't updated in 
 the API.
 ### Mobs
-* **Allay**: +160 Error
-* **Axolotl**: +160 Error
+* **Allay**: +300 Points
+* **Axolotl**: +40 Points
 * **Bat**: +10 Points
 * **Bee**: +60 Points
 * **Blaze**: +350 Points
@@ -28,9 +28,9 @@ the API.
 * **Endermite**: +300 Points
 * **Evoker**: +200 Points
 * **Fox**: +60 Points
-* **Frog**: +60 Error
+* **Frog**: +60 Points
 * **Ghast**: +5000 Points
-* **Glow_Squid**: +120 Error
+* **Glow_Squid**: +120 Points
 * **Goat**: +100 Points
 * **Guardian**: +160 Points
 * **Hoglin**: +300 Points
@@ -44,8 +44,8 @@ the API.
 * **Panda**: +280 Points
 * **Phantom**: +100 Points
 * **Pig**: +60 Points
-* **Piglin**: +120 Error
-* **Piglin_Brute**: +280 Error
+* **Piglin**: +120 Points
+* **Piglin_Brute**: +400 Points
 * **Pillager**: +120 Points
 * **Pollar_Bear**: +280 Points
 * **Pufferfish**: +70 Points
@@ -60,9 +60,9 @@ the API.
 * **Slime**: +180 Points
 * **Spider**: +140 Points
 * **Squid**: +80 Points
-* **Stray**: +270 Error
-* **Strider**: +160 Error
-* **Tadpole**: +40 Error
+* **Stray**: +270 Points
+* **Strider**: +160 Points
+* **Tadpole**: +40 Points
 * **Trader_Llama**: +160 Points
 * **Tropical_Fish**: +50 Points
 * **Turtle**: +60 Points
@@ -70,14 +70,14 @@ the API.
 * **Villager**: +60 Points
 * **Vindicator**: +160 Points
 * **Wandering_Trader**: +70 Points
-* **Warden**: +20000 Error
+* **Warden**: +20000 Points
 * **Witch**: +270 Points
 * **Wither**: +20000 Points
 * **Wither_Skeleton**: +320 Points
 * **Wolf**: +70 Points
-* **Zoglin**: +300 Error
+* **Zoglin**: +300 Points
 * **Zombie**: +100 Points
 * **Zombie_Horse**: +120 Points
 * **Zombie_Villager**: +100 Points
-* **Zombified_Piglin**: +150 Error
+* **Zombified_Piglin**: +150 Points
 * **Parrot**: +40 Points
